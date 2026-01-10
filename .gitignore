@@ -1,0 +1,14 @@
+# BMAD Output (can be versioned if needed)
+# _bmad-output/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo

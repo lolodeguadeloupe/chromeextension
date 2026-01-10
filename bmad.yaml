@@ -1,0 +1,21 @@
+# BMAD Method Configuration
+# Version: 6.0.0-alpha
+
+project:
+  name: chrome
+
+bmad:
+  version: "6.0.0-alpha"
+  folder: "_bmad"
+
+modules:
+  - core
+  - bmm
+
+ide:
+  - claude-code
+
+paths:
+  planning_artifacts: "_bmad-output/planning-artifacts"
+  implementation_artifacts: "_bmad-output/implementation-artifacts"
+  docs: "docs"
